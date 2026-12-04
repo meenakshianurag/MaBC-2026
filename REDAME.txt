@@ -1,0 +1,33 @@
+# MaBC-2026
+
+Dataset archives and analysis pipelines for **Male Breast Cancer (MaBC)** comparative transcriptomics, network analysis, cell-type deconvolution, and PDX modeling.
+
+---
+
+## Repository Contents
+
+All large dataset archives in this repository are tracked via **Git Large File Storage (Git LFS)**.
+
+| Step | Archive File | Description |
+| :--- | :--- | :--- |
+| **01** | `01_TCGA_BRCA_Data_Cleanup-20261119T161728Z-1-001.zip` | Cleaned TCGA-BRCA cohort expression and clinical metadata |
+| **02** | `02_GTEX_Breast_Data_Cleanup_V8-20261119T161733Z-1-001.zip` | Cleaned GTEx v8 normal breast tissue dataset (Part 1) |
+| **02** | `02_GTEX_Breast_Data_Cleanup_V8-20261119T161733Z-1-002.zip` | Cleaned GTEx v8 normal breast tissue dataset (Part 2) |
+| **03** | `03_Callari_Data_Cleanup-20261119T161731Z-1-001.zip` | Preprocessed Callari et al. breast cancer validation cohort |
+| **04** | `04_MBCvsFBC_DEgenes-20261119T161741Z-1-001.zip` | Differential gene expression results comparing Male vs. Female Breast Cancer |
+| **05** | `05_SCENIC-20261119T161750Z-1-001.zip` | SCENIC gene regulatory network and regulon activity outputs |
+| **06** | `06_Network_analysis-20261119T161747Z-1-001.zip` | Co-expression and functional gene network analysis |
+| **07** | `07_Cell_Type_Deconvolution-20261119T161736Z-1-001.zip` | Bulk RNA-seq cell-type deconvolution results |
+| **08** | `08_PDX_analysis-20261119T161744Z-1-001.zip` | Patient-Derived Xenograft (PDX) validation data and scripts |
+| **09** | `09_Jaccard_plot-20261119T161704Z-1-001.zip` | Pathway/gene-set overlap analysis and Jaccard similarity plots |
+
+---
+
+## How to Download the Data
+
+Because these archives total ~3.9 GB and are stored using **Git LFS**, standard `git clone` without Git LFS installed will only download small ~130-byte pointer files instead of the actual `.zip` datasets.
+
+### Option 1: Clone with Git LFS (Recommended)
+1. Install [Git LFS](https://git-lfs.com/) if it is not already installed on your machine:
+   ```bash
+   git lfs install
